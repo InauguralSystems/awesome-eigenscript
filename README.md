@@ -56,11 +56,11 @@ the `eigenscript` binary.
 
 ## Learning
 
-- **[docs/SPEC.md](https://github.com/InauguralSystems/EigenScript/blob/main/docs/SPEC.md)** —
+- **[docs/reference/SPEC.md](https://github.com/InauguralSystems/EigenScript/blob/main/docs/reference/SPEC.md)** —
   Language reference. Examples are runnable.
-- **[docs/STDLIB.md](https://github.com/InauguralSystems/EigenScript/blob/main/docs/STDLIB.md)** —
+- **[docs/reference/STDLIB.md](https://github.com/InauguralSystems/EigenScript/blob/main/docs/reference/STDLIB.md)** —
   Standard library reference.
-- **[docs/COMPARISON.md](https://github.com/InauguralSystems/EigenScript/blob/main/docs/COMPARISON.md)** —
+- **[docs/guide/COMPARISON.md](https://github.com/InauguralSystems/EigenScript/blob/main/docs/guide/COMPARISON.md)** —
   Side-by-side with Python and JavaScript.
 - **[examples/](https://github.com/InauguralSystems/EigenScript/tree/main/examples)** —
   Idiomatic examples in the language repo.
